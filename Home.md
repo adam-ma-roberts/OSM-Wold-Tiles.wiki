@@ -35,6 +35,10 @@ Layer 8 - 282mb and 65,536 files
 
 So as you can see, 87,380 files downloading at 3.5 files a second, is about 7 hours downloading. But downloading 400mb, takes minuets. 
 
+Layer 9 - 890mb and 262,657 files 
+
+So, 350,037 files, 28 hours ... 
+
 
 ### How to use 
 
