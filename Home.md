@@ -12,6 +12,19 @@ I (and i assume others) will wanted to be able to access them quicker with out h
 
 They are not a great deal of data together, but they are quite important. 
 
+### Data Size 
+
+As a rule of thumb each layer is about 4 times the size of the layer before. 
+
+Layer 1 - 40kb and 4 files
+Layer 2 - 108kb and 16 files
+Layer 3 - 350kb and 64 files 
+Layer 4 - 1.7mb and 256 files
+Layer 5 - 7.7mb and 1,024 files
+Layer 6 - 25mb and 4,096 files
+Layer 7 - 72mb and 16,384 files 
+Layer 8 - 282mb and 65,536 files
+
 ### Licence
 
 The contents is is open data, licensed under the Open Data Commons Open Database License (ODbL) by the OpenStreetMap Foundation (OSMF). You are free to copy, distribute, transmit and adapt our data, as long as you credit OpenStreetMap and its contributors. If you alter or build upon our data, you may distribute the result only under the same licence. 
