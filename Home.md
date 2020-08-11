@@ -12,6 +12,7 @@ I (and i assume others) will wanted to be able to access them quicker with out h
 
 They are not a great deal of data together, but they are quite important. 
 
+
 ### Data Size 
 
 As a rule of thumb each layer is about 4 times the size of the layer before. 
@@ -31,6 +32,13 @@ Layer 6 - 25mb and 4,096 files
 Layer 7 - 72mb and 16,384 files 
 
 Layer 8 - 282mb and 65,536 files
+
+So as you can see, 87,380 files downloading at 3.5 files a second, is about 7 hours downloading. But downloading 400mb, takes minuets. 
+
+
+### How to use 
+
+These work with Leaflet.js 
 
 
 ### Licence
