@@ -17,13 +17,21 @@ They are not a great deal of data together, but they are quite important.
 As a rule of thumb each layer is about 4 times the size of the layer before. 
 
 Layer 1 - 40kb and 4 files
+
 Layer 2 - 108kb and 16 files
+
 Layer 3 - 350kb and 64 files 
+
 Layer 4 - 1.7mb and 256 files
+
 Layer 5 - 7.7mb and 1,024 files
+
 Layer 6 - 25mb and 4,096 files
+
 Layer 7 - 72mb and 16,384 files 
+
 Layer 8 - 282mb and 65,536 files
+
 
 ### Licence
 
